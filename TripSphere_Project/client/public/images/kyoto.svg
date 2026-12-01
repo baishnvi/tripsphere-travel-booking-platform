@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="kyotoSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#20303f"/>
+      <stop offset="0.6" stop-color="#4a3b4c"/>
+      <stop offset="1" stop-color="#9b5a55"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c5f63"/>
+      <stop offset="1" stop-color="#162c31"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#kyotoSky)"/>
+  <circle cx="630" cy="120" r="40" fill="#ffd9b0" opacity="0.9"/>
+  <path d="M0 300 L120 240 L230 300 L230 500 L0 500 Z" fill="#1d2b2c"/>
+  <path d="M560 330 L680 250 L800 320 L800 500 L560 500 Z" fill="#1d2b2c"/>
+  <rect y="330" width="800" height="170" fill="url(#water)"/>
+  <path d="M0 350 Q 200 340 400 352 T 800 346" stroke="#7b9c93" stroke-width="2" fill="none" opacity="0.4"/>
+  <path d="M0 390 Q 220 380 440 392 T 800 384" stroke="#7b9c93" stroke-width="2" fill="none" opacity="0.3"/>
+  <g fill="#a6322f">
+    <rect x="330" y="150" width="12" height="230"/>
+    <rect x="458" y="150" width="12" height="230"/>
+    <rect x="310" y="150" width="180" height="14"/>
+    <rect x="300" y="178" width="200" height="12"/>
+    <rect x="290" y="205" width="220" height="10" opacity="0.85"/>
+  </g>
+  <path d="M300 150 Q 400 128 500 150" stroke="#7d2321" stroke-width="12" fill="none"/>
+  <path d="M366 260 L400 260 L400 380 L366 380 Z" fill="#f2c7a0" opacity="0.25"/>
+  <circle cx="120" cy="90" r="1.8" fill="#ffe9c9" opacity="0.75"/>
+  <circle cx="210" cy="60" r="1.4" fill="#ffe9c9" opacity="0.65"/>
+  <circle cx="520" cy="70" r="1.6" fill="#ffe9c9" opacity="0.55"/>
+</svg>

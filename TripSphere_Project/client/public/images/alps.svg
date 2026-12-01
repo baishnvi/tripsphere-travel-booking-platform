@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="alpSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fc6ee"/>
+      <stop offset="1" stop-color="#dcecf7"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f8ba0"/>
+      <stop offset="1" stop-color="#334b5e"/>
+    </linearGradient>
+    <linearGradient id="meadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5c8b58"/>
+      <stop offset="1" stop-color="#2c5236"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#alpSky)"/>
+  <circle cx="130" cy="95" r="34" fill="#fff6d8" opacity="0.85"/>
+  <path d="M0 400 L180 180 L280 300 L410 120 L560 340 L660 250 L800 400 L800 500 L0 500 Z" fill="url(#rock)"/>
+  <path d="M410 120 L355 220 L385 212 L410 236 L440 208 L470 228 L560 340 Z" fill="#f6fafc"/>
+  <path d="M180 180 L145 235 L172 228 L194 248 L220 226 L245 244 Z" fill="#eaf2f7" opacity="0.9"/>
+  <path d="M660 250 L632 292 L654 288 L672 304 L692 286 Z" fill="#f1f7fa" opacity="0.75"/>
+  <path d="M0 400 Q 200 365 420 400 T 800 392 L800 500 L0 500 Z" fill="url(#meadow)"/>
+  <path d="M60 470 Q 220 440 360 460 T 760 452" stroke="#a8c79a" stroke-width="4" fill="none" opacity="0.5"/>
+</svg>
