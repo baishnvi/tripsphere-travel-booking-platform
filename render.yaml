@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: tripsphere
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: TripSphere_Project
+    buildCommand: npm install --include=dev && npm --prefix client install --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
