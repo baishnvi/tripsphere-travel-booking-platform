@@ -188,4 +188,6 @@ and restart the server; trips and the demo account are re-seeded automatically.
 
 <img width="1366" height="715" alt="Screenshot (932)" src="https://github.com/user-attachments/assets/2c12d336-d19a-446f-9faf-d2b0be865d3d" />
 
+<img width="1343" height="720" alt="Screenshot (933)" src="https://github.com/user-attachments/assets/82b18cbd-916f-4b57-bdc0-9e8fd7395c14" />
+
 
