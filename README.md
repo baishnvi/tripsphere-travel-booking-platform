@@ -182,3 +182,10 @@ compatible with modern Node.js — no OpenSSL flags required.
 **Reset the demo data**
 Delete the `tripsphere` database in MongoDB (or drop the `bookings` and `trips` collections)
 and restart the server; trips and the demo account are re-seeded automatically.
+
+**Live Demo
+<img width="1358" height="721" alt="Screenshot (931)" src="https://github.com/user-attachments/assets/0d0fcda8-57f0-47ed-93d5-2856026e9b63" />
+
+<img width="1366" height="715" alt="Screenshot (932)" src="https://github.com/user-attachments/assets/2c12d336-d19a-446f-9faf-d2b0be865d3d" />
+
+
